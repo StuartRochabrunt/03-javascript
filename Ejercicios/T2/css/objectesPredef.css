@@ -1,0 +1,22 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 1px;
+  background-color: black;
+  padding: 1px;
+}
+
+.grid-container>div {
+  background-color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 15px;
+}
+
+.grid-container #item1 {
+  background-color: lightsalmon;
+}
+
+.grid-container #item2 {
+  background-color: lightgreen;
+}
